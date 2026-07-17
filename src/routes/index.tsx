@@ -318,14 +318,11 @@ function Landing() {
       {/* FOOTER */}
       <footer className="border-t border-border py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 md:flex-row">
-          <div className="flex items-center gap-2">
-            <span className="grid h-8 w-8 place-items-center rounded-md bg-primary text-primary-foreground">
-              <Activity className="h-4 w-4" />
-            </span>
-            <span className="font-display tracking-wide">
-              APTITUD <span className="text-primary">FIT</span>
-            </span>
-          </div>
+          <img
+            src={logoAsset.url}
+            alt="Aptitud Fit"
+            className="h-10 w-auto"
+          />
           <p className="text-xs text-foreground/60">
             © {new Date().getFullYear()} Aptitud Fit — Bienestar corporativo.
           </p>
