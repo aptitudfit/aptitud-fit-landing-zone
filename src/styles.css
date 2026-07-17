@@ -34,30 +34,30 @@
 
 :root {
   --radius: 0.5rem;
-  --background: oklch(0.14 0 0);
+  --background: oklch(0.13 0 0);
   --foreground: oklch(1 0 0);
-  --card: oklch(0.18 0 0);
+  --card: oklch(0.17 0 0);
   --card-foreground: oklch(1 0 0);
-  --popover: oklch(0.18 0 0);
+  --popover: oklch(0.17 0 0);
   --popover-foreground: oklch(1 0 0);
-  --primary: oklch(0.72 0.19 45);
-  --primary-foreground: oklch(0.14 0 0);
-  --secondary: oklch(0.22 0 0);
+  --primary: oklch(0.75 0.17 55);
+  --primary-foreground: oklch(0.13 0 0);
+  --secondary: oklch(0.21 0 0);
   --secondary-foreground: oklch(1 0 0);
-  --muted: oklch(0.22 0 0);
+  --muted: oklch(0.21 0 0);
   --muted-foreground: oklch(0.75 0 0);
-  --accent: oklch(0.72 0.19 45);
-  --accent-foreground: oklch(0.14 0 0);
+  --accent: oklch(0.82 0.17 75);
+  --accent-foreground: oklch(0.13 0 0);
   --destructive: oklch(0.6 0.25 25);
   --destructive-foreground: oklch(1 0 0);
-  --border: oklch(0.28 0 0);
-  --input: oklch(0.28 0 0);
-  --ring: oklch(0.72 0.19 45);
+  --border: oklch(0.26 0 0);
+  --input: oklch(0.26 0 0);
+  --ring: oklch(0.75 0.17 55);
 
-  --brand-orange: oklch(0.72 0.19 45);
-  --brand-orange-glow: oklch(0.78 0.2 55);
-  --gradient-orange: linear-gradient(135deg, oklch(0.72 0.19 45), oklch(0.78 0.2 55));
-  --shadow-orange: 0 20px 60px -20px oklch(0.72 0.19 45 / 0.5);
+  --brand-orange: oklch(0.72 0.18 45);
+  --brand-amber: oklch(0.85 0.17 80);
+  --gradient-orange: linear-gradient(135deg, oklch(0.68 0.19 40), oklch(0.85 0.17 80));
+  --shadow-orange: 0 20px 60px -20px oklch(0.75 0.19 55 / 0.55);
 }
 
 @layer base {
