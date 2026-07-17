@@ -72,13 +72,12 @@ function Landing() {
       {/* NAV */}
       <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <a href="#top" className="flex items-center gap-2">
-            <span className="grid h-9 w-9 place-items-center rounded-md bg-primary text-primary-foreground">
-              <Activity className="h-5 w-5" />
-            </span>
-            <span className="font-display text-xl tracking-wide">
-              APTITUD <span className="text-primary">FIT</span>
-            </span>
+          <a href="#top" className="flex items-center gap-3">
+            <img
+              src={logoAsset.url}
+              alt="Aptitud Fit — Siempre en movimiento"
+              className="h-10 w-auto md:h-12"
+            />
           </a>
           <nav className="hidden gap-8 text-sm text-foreground/80 md:flex">
             <a href="#servicios" className="hover:text-primary">Servicios</a>
