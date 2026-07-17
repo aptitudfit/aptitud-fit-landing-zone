@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import heroImg from "@/assets/hero.jpg";
+import logoAsset from "@/assets/aptitud-fit-logo.jpg.asset.json";
 
 const SEO_TITLE =
   "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking para Empresas";
