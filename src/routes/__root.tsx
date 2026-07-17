@@ -77,14 +77,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking" },
+      { name: "description", content: "Programas de pausas activas, charlas de bienestar y actividades outdoor para equipos. Empresas más sanas y productivas con Aptitud Fit." },
+      { name: "author", content: "Aptitud Fit" },
+      { property: "og:title", content: "APTITUD FIT — Bienestar Corporativo" },
+      { property: "og:description", content: "Pausas activas, charlas de bienestar y trekking para equipos de trabajo." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
