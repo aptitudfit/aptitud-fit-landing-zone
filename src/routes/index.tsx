@@ -15,8 +15,52 @@ import {
 } from "lucide-react";
 import heroImg from "@/assets/hero.jpg";
 
+const SEO_TITLE =
+  "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking para Empresas";
+const SEO_DESCRIPTION =
+  "Programas de pausas activas, charlas de bienestar y actividades outdoor para equipos. Reducí el ausentismo y mejorá el clima laboral con Aptitud Fit.";
+
 export const Route = createFileRoute("/")({
   component: Landing,
+  head: () => ({
+    meta: [
+      { title: SEO_TITLE },
+      { name: "description", content: SEO_DESCRIPTION },
+      { name: "keywords", content: "bienestar corporativo, pausas activas, charlas de bienestar, trekking empresas, salud laboral, RRHH, clima laboral, Aptitud Fit" },
+      { name: "robots", content: "index, follow" },
+      { name: "author", content: "Aptitud Fit" },
+      { property: "og:title", content: SEO_TITLE },
+      { property: "og:description", content: SEO_DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Aptitud Fit" },
+      { property: "og:locale", content: "es_AR" },
+      { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: SEO_TITLE },
+      { name: "twitter:description", content: SEO_DESCRIPTION },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          name: "Aptitud Fit",
+          description: SEO_DESCRIPTION,
+          url: "/",
+          telephone: "+54 9 351 258-5654",
+          areaServed: "AR",
+          serviceType: [
+            "Pausas activas",
+            "Charlas de bienestar",
+            "Actividades outdoor corporativas",
+            "Trekking para empresas",
+          ],
+        }),
+      },
+    ],
+  }),
 });
 
 const WHATSAPP = "https://wa.me/5493512585654";
