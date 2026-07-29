@@ -76,7 +76,9 @@ function Landing() {
             <img
               src={logoAsset.url}
               alt="Aptitud Fit — Siempre en movimiento"
-              className="h-10 w-auto md:h-12"
+              width={790}
+              height={597}
+              className="h-11 w-auto sm:h-12 md:h-14"
             />
           </a>
           <nav className="hidden gap-8 text-sm text-foreground/80 md:flex">
