@@ -14,7 +14,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import heroImg from "@/assets/hero.jpg";
-import logoAsset from "@/assets/aptitud-fit-logo.jpg.asset.json";
+import logoAsset from "@/assets/aptitud-fit-logo.png.asset.json";
 
 const SEO_TITLE =
   "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking para Empresas";
@@ -76,7 +76,9 @@ function Landing() {
             <img
               src={logoAsset.url}
               alt="Aptitud Fit — Siempre en movimiento"
-              className="h-10 w-auto md:h-12"
+              width={790}
+              height={597}
+              className="h-11 w-auto sm:h-12 md:h-14"
             />
           </a>
           <nav className="hidden gap-8 text-sm text-foreground/80 md:flex">
@@ -320,8 +322,11 @@ function Landing() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 md:flex-row">
           <img
             src={logoAsset.url}
-            alt="Aptitud Fit"
-            className="h-10 w-auto"
+            alt="Aptitud Fit — Siempre en movimiento"
+            width={790}
+            height={597}
+            loading="lazy"
+            className="h-11 w-auto sm:h-12 md:h-14"
           />
           <p className="text-xs text-foreground/60">
             © {new Date().getFullYear()} Aptitud Fit — Bienestar corporativo.
