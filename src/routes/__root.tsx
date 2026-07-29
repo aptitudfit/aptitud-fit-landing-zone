@@ -93,7 +93,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" },
-      { rel: "icon", href: "/__l5e/assets-v1/b00f389c-c110-4714-91f9-b9ab5897c294/aptitud-fit-logo.jpg", type: "image/jpeg" },
+      { rel: "icon", href: "/__l5e/assets-v1/0557b7cd-22b9-4524-840b-a2e769e7a720/aptitud-fit-logo.png", type: "image/png" },
     ],
   }),
   shellComponent: RootShell,
