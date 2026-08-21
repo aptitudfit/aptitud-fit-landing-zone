@@ -71,134 +71,196 @@ function Landing() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* NAV */}
-      <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <header className="sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
           <a href="#top" className="flex items-center gap-3">
             <img
               src={logoAsset.url}
               alt="Aptitud Fit — Siempre en movimiento"
               width={790}
               height={597}
-              className="h-11 w-auto sm:h-12 md:h-14"
+              className="h-10 w-auto sm:h-12"
             />
           </a>
-          <nav className="hidden gap-8 text-sm text-foreground/80 md:flex">
-            <a href="#servicios" className="hover:text-primary">Servicios</a>
-            <a href="#beneficios" className="hover:text-primary">Beneficios</a>
-            <a href="#testimonios" className="hover:text-primary">Testimonios</a>
-            <a href="#como-funciona" className="hover:text-primary">Cómo funciona</a>
+          <nav className="hidden gap-8 text-sm text-foreground/75 md:flex">
+            <a href="#servicios" className="transition hover:text-primary">Servicios</a>
+            <a href="#beneficios" className="transition hover:text-primary">Beneficios</a>
+            <a href="#testimonios" className="transition hover:text-primary">Casos</a>
+            <a href="#como-funciona" className="transition hover:text-primary">Cómo funciona</a>
           </nav>
-          <a
-            href={WHATSAPP}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition hover:opacity-90 md:inline-block"
-          >
-            Agendar
-          </a>
-        </div>
-      </header>
-
-      {/* HERO */}
-      <section id="top" className="relative overflow-hidden">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-30"
-          style={{
-            backgroundImage: `radial-gradient(600px circle at 20% 10%, oklch(0.72 0.19 45 / 0.35), transparent 60%), radial-gradient(500px circle at 90% 40%, oklch(0.72 0.19 45 / 0.2), transparent 60%)`,
-          }}
-        />
-        <div className="relative mx-auto max-w-7xl px-6 pb-16 pt-16 md:pt-24">
-          <div className="mx-auto max-w-4xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-primary">
-              <Sparkles className="h-3.5 w-3.5" /> Bienestar Corporativo
-            </span>
-            <h1 className="mt-6 font-display text-5xl leading-[0.95] md:text-7xl">
-              EQUIPOS MÁS <span className="text-primary">SANOS</span>,
-              <br />
-              EMPRESAS MÁS <span className="text-primary">PRODUCTIVAS</span>
-            </h1>
-            <p className="mx-auto mt-6 max-w-2xl text-lg text-foreground/80">
-              En <span className="text-primary font-semibold">Aptitud Fit</span> diseñamos programas de
-              pausas activas, charlas de bienestar y experiencias outdoor para transformar la salud
-              y el clima de tu equipo de trabajo.
-            </p>
-          </div>
-
-          {/* VIDEO */}
-          <div className="mx-auto mt-12 max-w-4xl">
-            <div
-              className="relative aspect-video w-full overflow-hidden rounded-2xl border border-border bg-secondary shadow-2xl"
-              style={{ boxShadow: "var(--shadow-orange)" }}
-            >
-              <img
-                src={heroImg}
-                alt="Equipo corporativo haciendo pausa activa"
-                width={1024}
-                height={1024}
-                className="h-full w-full object-cover opacity-70"
-              />
-              <div className="absolute inset-0 grid place-items-center bg-background/40">
-                <div className="text-center">
-                  <div className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-primary text-primary-foreground shadow-2xl">
-                    <svg viewBox="0 0 24 24" className="h-8 w-8 fill-current"><path d="M8 5v14l11-7z" /></svg>
-                  </div>
-                  <p className="mt-4 text-sm font-semibold uppercase tracking-widest text-white/90">
-                    Video de presentación
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* CTA */}
-          <div className="mt-10 flex flex-col items-center">
+          <div className="flex items-center gap-3">
             <a
               href={WHATSAPP}
               target="_blank"
               rel="noopener noreferrer"
-              className="blink-cta group inline-flex items-center gap-3 rounded-full bg-primary px-10 py-5 font-display text-2xl uppercase tracking-widest text-primary-foreground transition hover:opacity-95"
+              className="hidden rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition hover:opacity-90 sm:inline-block"
             >
-              <MessageCircle className="h-6 w-6" />
-              Agendar Sesión
+              Agendar demostración
             </a>
-            <p className="mt-3 text-xs uppercase tracking-widest text-foreground/60">
-              Respuesta directa por WhatsApp
+            <a
+              href={WHATSAPP}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-md border border-primary px-4 py-2 text-sm font-medium text-primary transition hover:bg-primary/10"
+            >
+              Escribinos
+            </a>
+          </div>
+        </div>
+      </header>
+
+      {/* BARRA DE CONFIANZA */}
+      <div className="border-b border-border/60 bg-secondary/20 py-6">
+        <div className="mx-auto max-w-7xl px-6 text-center">
+          <p className="text-sm text-foreground/70">
+            Equipos de trabajo más sanos, con menos ausentismo y mejor clima laboral.
+          </p>
+        </div>
+      </div>
+
+      {/* HERO */}
+      <section id="top" className="surface-glow relative overflow-hidden border-b border-border/60">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
+          <div>
+            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-primary">
+              <Activity className="h-3.5 w-3.5" /> Bienestar corporativo
+            </span>
+            <h1 className="mt-6 text-5xl leading-[1.05] tracking-tight md:text-6xl">
+              Equipos más sanos,
+              <br />
+              empresas más <span className="text-primary">productivas</span>.
+            </h1>
+            <p className="mt-6 max-w-lg text-base leading-relaxed text-foreground/70">
+              En Aptitud Fit diseñamos programas de pausas activas, charlas de bienestar y
+              experiencias outdoor para transformar la salud y el clima de tu equipo de trabajo.
             </p>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a
+                href={WHATSAPP}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="blink-cta inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition hover:opacity-90"
+              >
+                <MessageCircle className="h-4 w-4" />
+                Agendar sesión
+              </a>
+              <a
+                href="#servicios"
+                className="inline-flex items-center gap-2 rounded-md border border-border px-6 py-3 text-sm font-medium text-foreground transition hover:border-primary hover:text-primary"
+              >
+                Ver programas <ArrowRight className="h-4 w-4" />
+              </a>
+            </div>
+            <p className="mt-4 text-xs text-foreground/50">Respuesta directa por WhatsApp</p>
+          </div>
+
+          {/* VIDEO */}
+          <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-border bg-secondary">
+            <img
+              src={heroImg}
+              alt="Equipo corporativo haciendo una pausa activa en la oficina"
+              width={1024}
+              height={1024}
+              className="h-full w-full object-cover opacity-70"
+            />
+            <div className="absolute inset-0 grid place-items-center bg-background/40">
+              <div className="text-center">
+                <div className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-primary text-primary-foreground">
+                  <svg viewBox="0 0 24 24" className="h-7 w-7 fill-current"><path d="M8 5v14l11-7z" /></svg>
+                </div>
+                <p className="mt-3 text-xs uppercase tracking-widest text-foreground/70">
+                  Video de presentación
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* SERVICIOS */}
-      <section id="servicios" className="border-t border-border py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <SectionHeader eyebrow="Servicios" title="LO QUE HACEMOS POR TU EQUIPO" />
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
+      <section id="servicios" className="border-b border-border/60 py-24">
+        <div className="mx-auto grid max-w-7xl gap-12 px-6 md:grid-cols-[minmax(0,380px)_1fr]">
+          <div>
+            <span className="text-xs font-medium uppercase tracking-[0.2em] text-primary">Servicios</span>
+            <h2 className="mt-4 text-4xl leading-tight md:text-5xl">
+              Lo que hacemos
+              <br />
+              por tu equipo.
+            </h2>
+            <p className="mt-5 text-foreground/70">
+              Programas modulares que se adaptan a la jornada, el espacio y los objetivos de cada
+              empresa.
+            </p>
+            <a
+              href={WHATSAPP}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition hover:opacity-90"
+            >
+              Agendar demostración
+            </a>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2">
             {[
               {
                 icon: Activity,
-                title: "Pausas Activas",
-                desc: "Rutinas breves de movimiento durante la jornada laboral para reducir tensión, mejorar la postura y recargar energía.",
+                title: "Pausas activas",
+                items: [
+                  "Rutinas breves durante la jornada laboral",
+                  "Menos tensión muscular y mejor postura",
+                  "Presencial o virtual para equipos remotos",
+                ],
               },
               {
                 icon: Mic,
-                title: "Charlas de Bienestar",
-                desc: "Capacitaciones sobre salud física, mental, hábitos, nutrición y manejo del estrés adaptadas a tu empresa.",
+                title: "Charlas de bienestar",
+                items: [
+                  "Salud física, mental y manejo del estrés",
+                  "Hábitos, nutrición y descanso",
+                  "Contenidos adaptados a tu empresa",
+                ],
               },
               {
                 icon: Mountain,
-                title: "Actividades Outdoor",
-                desc: "Trekking, salidas grupales y experiencias en la naturaleza que fortalecen los vínculos del equipo.",
+                title: "Actividades outdoor",
+                items: [
+                  "Trekking y salidas grupales",
+                  "Experiencias en la naturaleza",
+                  "Integración real entre áreas",
+                ],
+              },
+              {
+                icon: Users,
+                title: "Programas a medida",
+                items: [
+                  "Diagnóstico inicial del equipo",
+                  "Cronograma anual de actividades",
+                  "Seguimiento y reportes de participación",
+                ],
               },
             ].map((s) => (
-              <div
-                key={s.title}
-                className="group relative overflow-hidden rounded-2xl border border-border bg-card p-8 transition hover:border-primary/60"
-              >
-                <div className="mb-6 inline-grid h-14 w-14 place-items-center rounded-xl bg-primary text-primary-foreground">
-                  <s.icon className="h-7 w-7" />
+              <div key={s.title} className="rounded-xl border border-border bg-card p-7">
+                <div className="flex items-center gap-3">
+                  <s.icon className="h-5 w-5 text-primary" />
+                  <h3 className="text-xl">{s.title}</h3>
                 </div>
-                <h3 className="font-display text-2xl uppercase text-primary">{s.title}</h3>
-                <p className="mt-3 text-foreground/80">{s.desc}</p>
+                <ul className="mt-5 space-y-3">
+                  {s.items.map((it) => (
+                    <li key={it} className="flex gap-3 text-sm text-foreground/75">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                      {it}
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={WHATSAPP}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+                >
+                  Más información <ArrowRight className="h-4 w-4" />
+                </a>
               </div>
             ))}
           </div>
@@ -206,24 +268,36 @@ function Landing() {
       </section>
 
       {/* BENEFICIOS */}
-      <section id="beneficios" className="border-t border-border bg-secondary/30 py-24">
+      <section id="beneficios" className="surface-glow border-b border-border/60 py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionHeader eyebrow="Beneficios" title="POR QUÉ LAS EMPRESAS NOS ELIGEN" />
-          <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-10 md:grid-cols-2 md:items-end">
+            <div>
+              <span className="text-xs font-medium uppercase tracking-[0.2em] text-primary">Beneficios</span>
+              <h2 className="mt-4 text-4xl leading-tight md:text-5xl">
+                Resultados concretos
+                <br />
+                para tu organización.
+              </h2>
+            </div>
+            <p className="text-foreground/70">
+              Invertir en bienestar deja de ser un gasto: se traduce en menos licencias, mejor clima
+              y equipos que rinden mejor durante toda la jornada.
+            </p>
+          </div>
+
+          <div className="mt-14 grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
             {[
               { icon: TrendingDown, title: "Reducción del ausentismo", desc: "Menos licencias y menos días perdidos por dolores musculares y estrés." },
-              { icon: Heart, title: "Mejora del clima laboral", desc: "Un equipo que se mueve junto se conecta y colabora mejor." },
+              { icon: Heart, title: "Mejor clima laboral", desc: "Un equipo que se mueve junto se conecta y colabora mejor." },
               { icon: Zap, title: "Mayor productividad", desc: "Cuerpos activos, mentes despiertas: rinden más durante toda la jornada." },
               { icon: Users, title: "Compromiso del equipo", desc: "Tus colaboradores sienten que la empresa invierte en ellos." },
               { icon: Activity, title: "Salud física real", desc: "Prevenimos lesiones y patologías comunes del trabajo de oficina." },
-              { icon: Sparkles, title: "Marca empleadora fuerte", desc: "Sumás un beneficio concreto que diferencia a tu empresa." },
+              { icon: Check, title: "Marca empleadora fuerte", desc: "Sumás un beneficio concreto que diferencia a tu empresa." },
             ].map((b) => (
-              <div key={b.title} className="rounded-xl border border-border bg-card p-6">
-                <div className="mb-4 inline-grid h-10 w-10 place-items-center rounded-lg bg-primary/15 text-primary">
-                  <b.icon className="h-5 w-5" />
-                </div>
-                <h4 className="font-display text-lg uppercase text-primary">{b.title}</h4>
-                <p className="mt-1 text-sm text-foreground/80">{b.desc}</p>
+              <div key={b.title} className="bg-card p-8">
+                <b.icon className="h-5 w-5 text-primary" />
+                <h3 className="mt-5 text-lg">{b.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-foreground/70">{b.desc}</p>
               </div>
             ))}
           </div>
@@ -231,25 +305,30 @@ function Landing() {
       </section>
 
       {/* TESTIMONIOS */}
-      <section id="testimonios" className="border-t border-border py-24">
+      <section id="testimonios" className="border-b border-border/60 py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionHeader
-            eyebrow="Testimonios"
-            title="LO QUE DICEN NUESTROS CLIENTES"
-            sub="Mensajes reales que nos enviaron por WhatsApp"
-          />
+          <div className="grid gap-10 md:grid-cols-2 md:items-end">
+            <div>
+              <span className="text-xs font-medium uppercase tracking-[0.2em] text-primary">Casos</span>
+              <h2 className="mt-4 text-4xl leading-tight md:text-5xl">
+                Lo que dicen
+                <br />
+                nuestros clientes.
+              </h2>
+            </div>
+            <p className="text-foreground/70">Mensajes reales que nos enviaron por WhatsApp.</p>
+          </div>
+
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {Array.from({ length: 6 }).map((_, i) => (
               <div
                 key={i}
-                className="aspect-[9/16] max-h-[520px] overflow-hidden rounded-2xl border-2 border-dashed border-border bg-card p-4"
+                className="aspect-[9/16] max-h-[520px] overflow-hidden rounded-xl border border-dashed border-border bg-card p-4"
               >
-                <div className="flex h-full flex-col items-center justify-center rounded-xl bg-secondary/40 text-center">
-                  <MessageCircle className="h-10 w-10 text-primary" />
-                  <p className="mt-4 font-display text-sm uppercase tracking-widest text-foreground/70">
-                    Captura de WhatsApp
-                  </p>
-                  <p className="mt-1 text-xs text-foreground/50">Espacio #{i + 1}</p>
+                <div className="flex h-full flex-col items-center justify-center rounded-lg bg-secondary/40 text-center">
+                  <MessageCircle className="h-8 w-8 text-primary" />
+                  <p className="mt-4 text-sm text-foreground/70">Captura de WhatsApp</p>
+                  <p className="mt-1 text-xs text-foreground/40">Espacio #{i + 1}</p>
                 </div>
               </div>
             ))}
@@ -258,9 +337,9 @@ function Landing() {
       </section>
 
       {/* CLIENTES */}
-      <section className="border-t border-border bg-secondary/30 py-16">
+      <section className="border-b border-border/60 bg-secondary/20 py-16">
         <div className="mx-auto max-w-7xl px-6">
-          <p className="text-center font-display text-sm uppercase tracking-widest text-primary">
+          <p className="text-center text-sm text-foreground/70">
             Empresas que ya confiaron en nosotros
           </p>
           <div className="mt-8 overflow-hidden">
@@ -269,9 +348,9 @@ function Landing() {
                 Array.from({ length: 8 }).map((_, i) => (
                   <div
                     key={`${r}-${i}`}
-                    className="grid h-20 w-40 shrink-0 place-items-center rounded-lg border border-dashed border-border bg-card/60"
+                    className="grid h-16 w-36 shrink-0 place-items-center rounded-lg border border-dashed border-border bg-card/60"
                   >
-                    <span className="font-display text-sm uppercase tracking-widest text-foreground/50">
+                    <span className="text-xs uppercase tracking-widest text-foreground/45">
                       Logo {i + 1}
                     </span>
                   </div>
@@ -283,9 +362,13 @@ function Landing() {
       </section>
 
       {/* COMO FUNCIONA */}
-      <section id="como-funciona" className="border-t border-border py-24">
+      <section id="como-funciona" className="py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionHeader eyebrow="Cómo funciona" title="EMPEZAR ES MUY SIMPLE" />
+          <div className="max-w-2xl">
+            <span className="text-xs font-medium uppercase tracking-[0.2em] text-primary">Cómo funciona</span>
+            <h2 className="mt-4 text-4xl leading-tight md:text-5xl">Empezar es muy simple.</h2>
+          </div>
+
           <div className="mt-14 grid gap-6 md:grid-cols-4">
             {[
               { icon: MessageCircle, title: "Contactanos", desc: "Escribinos por WhatsApp y contanos sobre tu equipo." },
@@ -293,28 +376,35 @@ function Landing() {
               { icon: CalendarCheck, title: "Plan a medida", desc: "Diseñamos un programa personalizado con días y horarios." },
               { icon: Rocket, title: "Puesta en marcha", desc: "Ejecutamos el programa y medimos resultados juntos." },
             ].map((s, i) => (
-              <div key={s.title} className="relative rounded-2xl border border-border bg-card p-6">
-                <span className="absolute -top-4 left-6 rounded-md bg-primary px-3 py-1 font-display text-sm text-primary-foreground">
-                  Paso {i + 1}
-                </span>
-                <s.icon className="mt-3 h-8 w-8 text-primary" />
-                <h4 className="mt-4 font-display text-xl uppercase">{s.title}</h4>
-                <p className="mt-2 text-sm text-foreground/80">{s.desc}</p>
+              <div key={s.title} className="rounded-xl border border-border bg-card p-7">
+                <span className="text-xs font-medium text-primary">Paso {i + 1}</span>
+                <s.icon className="mt-4 h-6 w-6 text-primary" />
+                <h3 className="mt-4 text-xl">{s.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-foreground/70">{s.desc}</p>
               </div>
             ))}
           </div>
+        </div>
+      </section>
 
-          <div className="mt-16 flex justify-center">
-            <a
-              href={WHATSAPP}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="blink-cta inline-flex items-center gap-3 rounded-full bg-primary px-10 py-5 font-display text-xl uppercase tracking-widest text-primary-foreground"
-            >
-              <MessageCircle className="h-5 w-5" />
-              Agendar Sesión
-            </a>
-          </div>
+      {/* CTA FINAL */}
+      <section className="surface-glow border-t border-border/60 py-20">
+        <div className="mx-auto flex max-w-4xl flex-col items-center px-6 text-center">
+          <h2 className="text-4xl leading-tight md:text-5xl">
+            Llevá el bienestar a tu empresa.
+          </h2>
+          <p className="mt-4 max-w-xl text-foreground/70">
+            Coordinamos una primera sesión de diagnóstico sin costo para tu equipo.
+          </p>
+          <a
+            href={WHATSAPP}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="blink-cta mt-8 inline-flex items-center gap-2 rounded-md bg-primary px-8 py-4 text-sm font-medium text-primary-foreground transition hover:opacity-90"
+          >
+            <MessageCircle className="h-4 w-4" />
+            Agendar sesión
+          </a>
         </div>
       </section>
 
@@ -327,23 +417,13 @@ function Landing() {
             width={790}
             height={597}
             loading="lazy"
-            className="h-11 w-auto sm:h-12 md:h-14"
+            className="h-11 w-auto sm:h-12"
           />
           <p className="text-xs text-foreground/60">
             © {new Date().getFullYear()} Aptitud Fit — Bienestar corporativo.
           </p>
         </div>
       </footer>
-    </div>
-  );
-}
-
-function SectionHeader({ eyebrow, title, sub }: { eyebrow: string; title: string; sub?: string }) {
-  return (
-    <div className="mx-auto max-w-3xl text-center">
-      <span className="font-display text-sm uppercase tracking-[0.3em] text-primary">{eyebrow}</span>
-      <h2 className="mt-3 font-display text-4xl md:text-5xl">{title}</h2>
-      {sub && <p className="mt-3 text-foreground/70">{sub}</p>}
     </div>
   );
 }
