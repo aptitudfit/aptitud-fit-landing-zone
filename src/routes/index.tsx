@@ -413,7 +413,7 @@ function Landing() {
       <footer className="border-t border-border py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 md:flex-row">
           <img
-            src={logoAsset.url}
+            src={footerLogoAsset.url}
             alt="Aptitud Fit — Siempre en movimiento"
             width={790}
             height={597}
