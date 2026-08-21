@@ -11,7 +11,8 @@ import {
   ClipboardList,
   CalendarCheck,
   Rocket,
-  Sparkles,
+  Check,
+  ArrowRight,
 } from "lucide-react";
 import heroImg from "@/assets/hero.jpg";
 import logoAsset from "@/assets/aptitud-fit-logo.png.asset.json";
