@@ -21,7 +21,8 @@ import heroPausas from "@/assets/hero-pausas.jpg";
 import heroCharlas from "@/assets/hero-charlas.jpg";
 import heroOutdoor from "@/assets/hero-outdoor.jpg";
 import teamBuildingImg from "@/assets/team-building.jpg";
-import logoAsset from "@/assets/aptitud-fit-logo-transparent.png.asset.json";
+import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
+import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
 
 const SEO_TITLE =
   "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking para Empresas";
