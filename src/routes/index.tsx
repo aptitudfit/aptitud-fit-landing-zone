@@ -17,9 +17,8 @@ import {
   Quote,
   Send,
 } from "lucide-react";
-import heroPausas from "@/assets/hero-pausas.jpg";
-import heroCharlas from "@/assets/hero-charlas.jpg";
-import teamBuildingImg from "@/assets/team-building.jpg";
+import stagePhoto from "@/assets/services/pausas-escenario.jpg.asset.json";
+import teamGroupPhoto from "@/assets/services/team-building-grupo.jpg.asset.json";
 import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
 import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
 import client2 from "@/assets/clients/client-2.png.asset.json";
@@ -120,7 +119,7 @@ const SERVICES = [
   {
     icon: Activity,
     title: "Pausas activas",
-    photos: [HERO_SLIDES[0], HERO_SLIDES[1]],
+    photos: [{ src: stagePhoto.url, alt: "Pausa activa de Aptitud Fit en el escenario de Universidad Siglo 21" }, HERO_SLIDES[0], HERO_SLIDES[1]],
     description:
       "Sesiones cortas de 10 a 15 minutos dentro de la jornada laboral, guiadas por profesores de educación física. Trabajamos movilidad, elongación y respiración en el mismo puesto de trabajo, sin necesidad de cambiarse de ropa ni de espacio.",
     items: [
@@ -132,7 +131,7 @@ const SERVICES = [
   {
     icon: Mic,
     title: "Charlas de bienestar",
-    photos: [HERO_SLIDES[4], { src: heroCharlas, alt: "Charla de bienestar para equipos" }],
+    photos: [HERO_SLIDES[4]],
     description:
       "Encuentros dinámicos de 45 a 60 minutos donde abordamos salud física, mental y hábitos cotidianos con un lenguaje simple y aplicable. Cada charla se arma sobre el diagnóstico previo del equipo y termina con acciones concretas.",
     items: [
@@ -156,7 +155,7 @@ const SERVICES = [
   {
     icon: Users,
     title: "Team building",
-    photos: [{ src: teamBuildingImg, alt: "Dinámica de team building" }, { src: heroPausas, alt: "Actividad grupal de integración para equipos" }],
+    photos: [{ src: teamGroupPhoto.url, alt: "Grupo de Aptitud Fit en una actividad inclusiva de team building" }],
     description:
       "Juegos y desafíos grupales diseñados para romper barreras entre áreas y fortalecer la comunicación. Cada dinámica se cierra con una reflexión guiada para llevar el aprendizaje al día a día laboral.",
     items: [
