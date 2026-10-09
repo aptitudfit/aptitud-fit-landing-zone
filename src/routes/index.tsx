@@ -21,7 +21,8 @@ import heroPausas from "@/assets/hero-pausas.jpg";
 import heroCharlas from "@/assets/hero-charlas.jpg";
 import heroOutdoor from "@/assets/hero-outdoor.jpg";
 import teamBuildingImg from "@/assets/team-building.jpg";
-import logoAsset from "@/assets/aptitud-fit-logo-transparent.png.asset.json";
+import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
+import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
 
 const SEO_TITLE =
   "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking para Empresas";
@@ -342,10 +343,10 @@ function Landing() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
           <a href="#top" className="flex items-center gap-3">
             <img
-              src={logoAsset.url}
+              src={logoHorizontal.url}
               alt="Aptitud Fit — Siempre en movimiento"
-              width={2244}
-              height={356}
+              width={1955}
+              height={560}
               className="h-9 w-auto sm:h-11"
             />
           </a>
@@ -576,12 +577,12 @@ function Landing() {
       <footer className="border-t border-border py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 md:flex-row">
           <img
-            src={logoAsset.url}
+            src={logoHorizontal.url}
             alt="Aptitud Fit — Siempre en movimiento"
-            width={2244}
-            height={356}
+            width={1955}
+            height={560}
             loading="lazy"
-            className="h-9 w-auto sm:h-11"
+            className="h-10 w-auto sm:h-14"
           />
           <p className="text-xs text-foreground/60">
             © {new Date().getFullYear()} Aptitud Fit — Bienestar corporativo.
