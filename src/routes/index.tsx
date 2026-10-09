@@ -19,6 +19,9 @@ import {
 } from "lucide-react";
 import stagePhoto from "@/assets/services/pausas-escenario.jpg.asset.json";
 import teamGroupPhoto from "@/assets/services/team-building-grupo.jpg.asset.json";
+import teamSillaPhoto from "@/assets/services/team-building-silla.jpg.asset.json";
+import charlasNutricion from "@/assets/services/charlas-nutricion.jpg.asset.json";
+import charlasProyector from "@/assets/services/charlas-proyector.jpg.asset.json";
 import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
 import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
 import client2 from "@/assets/clients/client-2.png.asset.json";
@@ -131,7 +134,10 @@ const SERVICES = [
   {
     icon: Mic,
     title: "Charlas de bienestar",
-    photos: [HERO_SLIDES[4]],
+    photos: [
+      { src: charlasNutricion.url, alt: "Charla de nutrición de Aptitud Fit con ejemplos de platos saludables proyectados" },
+      { src: charlasProyector.url, alt: "Equipo posando junto a la proyección del programa integral de Aptitud Fit" },
+    ],
     description:
       "Encuentros dinámicos de 45 a 60 minutos donde abordamos salud física, mental y hábitos cotidianos con un lenguaje simple y aplicable. Cada charla se arma sobre el diagnóstico previo del equipo y termina con acciones concretas.",
     items: [
@@ -155,7 +161,10 @@ const SERVICES = [
   {
     icon: Users,
     title: "Team building",
-    photos: [{ src: teamGroupPhoto.url, alt: "Grupo de Aptitud Fit en una actividad inclusiva de team building" }],
+    photos: [
+      { src: teamSillaPhoto.url, alt: "Equipo de Aptitud Fit avanzando por un sendero con una silla de ruedas todo terreno" },
+      { src: teamGroupPhoto.url, alt: "Grupo de Aptitud Fit con su bandera en una actividad inclusiva de team building" },
+    ],
     description:
       "Juegos y desafíos grupales diseñados para romper barreras entre áreas y fortalecer la comunicación. Cada dinámica se cierra con una reflexión guiada para llevar el aprendizaje al día a día laboral.",
     items: [
