@@ -23,7 +23,6 @@ import heroOutdoor from "@/assets/hero-outdoor.jpg";
 import teamBuildingImg from "@/assets/team-building.jpg";
 import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
 import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
-import client1 from "@/assets/clients/client-1.png.asset.json";
 import client2 from "@/assets/clients/client-2.png.asset.json";
 import client3 from "@/assets/clients/client-3.png.asset.json";
 import client4 from "@/assets/clients/client-4.png.asset.json";
