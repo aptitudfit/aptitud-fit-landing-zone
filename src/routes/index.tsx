@@ -23,6 +23,29 @@ import heroOutdoor from "@/assets/hero-outdoor.jpg";
 import teamBuildingImg from "@/assets/team-building.jpg";
 import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
 import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
+import client1 from "@/assets/clients/client-1.png.asset.json";
+import client2 from "@/assets/clients/client-2.png.asset.json";
+import client3 from "@/assets/clients/client-3.png.asset.json";
+import client4 from "@/assets/clients/client-4.png.asset.json";
+import client5 from "@/assets/clients/client-5.png.asset.json";
+import client6 from "@/assets/clients/client-6.png.asset.json";
+import client7 from "@/assets/clients/client-7.png.asset.json";
+import client8 from "@/assets/clients/client-8.png.asset.json";
+import client9 from "@/assets/clients/client-9.png.asset.json";
+import client10 from "@/assets/clients/client-10.png.asset.json";
+
+const CLIENT_LOGOS = [
+  { src: client1.url, name: "Systel", cls: "h-11 md:h-[52px]" },
+  { src: client2.url, name: "Rapiboy", cls: "h-12 md:h-14" },
+  { src: client3.url, name: "MB Consultor de Líderes y Negocios", cls: "h-9 md:h-11" },
+  { src: client4.url, name: "Cliente corporativo", cls: "h-9 md:h-11" },
+  { src: client5.url, name: "Getzwork", cls: "h-5 md:h-6" },
+  { src: client6.url, name: "Ayassa Fombella", cls: "h-11 md:h-[52px]" },
+  { src: client7.url, name: "Grupo Contemas", cls: "h-7 md:h-8" },
+  { src: client8.url, name: "Nobis Medical", cls: "h-6 md:h-7" },
+  { src: client9.url, name: "Proaco", cls: "h-7 md:h-8" },
+  { src: client10.url, name: "Universidad Siglo 21", cls: "h-8 md:h-9" },
+];
 
 const SEO_TITLE =
   "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking para Empresas";
@@ -525,18 +548,25 @@ function Landing() {
           <p className="text-center text-sm text-foreground/70">
             Empresas que ya confiaron en nosotros
           </p>
-          <div className="mt-8 overflow-hidden">
-            <div className="marquee flex w-max gap-16">
+          <div
+            className="mt-10 overflow-hidden"
+            style={{
+              WebkitMaskImage:
+                "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+              maskImage:
+                "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+            }}
+          >
+            <div className="marquee flex w-max items-center">
               {[...Array(2)].flatMap((_, r) =>
-                Array.from({ length: 8 }).map((_, i) => (
-                  <div
-                    key={`${r}-${i}`}
-                    className="grid h-16 w-36 shrink-0 place-items-center rounded-lg border border-dashed border-border bg-card/60"
-                  >
-                    <span className="text-xs uppercase tracking-widest text-foreground/45">
-                      Logo {i + 1}
-                    </span>
-                  </div>
+                CLIENT_LOGOS.map((c) => (
+                  <img
+                    key={`${r}-${c.name}`}
+                    src={c.src}
+                    alt={c.name}
+                    loading="lazy"
+                    className={`w-auto shrink-0 object-contain px-8 opacity-85 transition-opacity duration-300 hover:opacity-100 md:px-12 ${c.cls}`}
+                  />
                 )),
               )}
             </div>
