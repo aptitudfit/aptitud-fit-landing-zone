@@ -1,4 +1,4 @@
-- [ ] Center Systel and remove surrounding symbols.
-- [ ] Add the two uploaded company logos and enlarge the client strip.
-- [ ] Show the four experience photos only in the trekking service.
-- [ ] Verify the client strip and trekking photo controls.
+- [x] Center Systel and remove surrounding symbols.
+- [x] Add the two uploaded company logos and enlarge the client strip.
+- [x] Show the four experience photos only in the trekking service.
+- [x] Verify the client strip and trekking photo controls.
