@@ -19,7 +19,6 @@ import {
 } from "lucide-react";
 import heroPausas from "@/assets/hero-pausas.jpg";
 import heroCharlas from "@/assets/hero-charlas.jpg";
-import heroOutdoor from "@/assets/hero-outdoor.jpg";
 import teamBuildingImg from "@/assets/team-building.jpg";
 import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
 import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
@@ -36,6 +35,13 @@ import systelWordmark from "@/assets/clients/systel-wordmark.png.asset.json";
 import santex from "@/assets/clients/santex.png.asset.json";
 import morConsulting from "@/assets/clients/mor-consulting.png.asset.json";
 import { TrekkingGallery } from "@/components/trekking-gallery";
+import { ServiceGallery } from "@/components/service-gallery";
+import { Button } from "@/components/ui/button";
+import coverGroup from "@/assets/covers/pausa-grupal.jpg.asset.json";
+import coverOffice from "@/assets/covers/pausa-oficina.jpg.asset.json";
+import coverRiver from "@/assets/covers/equipo-rio.jpg.asset.json";
+import coverForest from "@/assets/covers/equipo-sendero.jpg.asset.json";
+import coverTalk from "@/assets/covers/charla-equipo.jpg.asset.json";
 
 const CLIENT_LOGOS = [
   { src: systelWordmark.url, name: "Systel", cls: "h-8 md:h-10" },
@@ -103,16 +109,18 @@ export const Route = createFileRoute("/")({
 const WHATSAPP = "https://wa.me/5493512585654";
 
 const HERO_SLIDES = [
-  { src: heroPausas, alt: "Equipo corporativo haciendo una pausa activa en la oficina" },
-  { src: heroOutdoor, alt: "Equipo de empresa haciendo trekking al amanecer" },
-  { src: heroCharlas, alt: "Charla de bienestar corporativo frente a un equipo" },
+  { src: coverGroup.url, alt: "Equipo participando en una pausa activa grupal con Aptitud Fit" },
+  { src: coverOffice.url, alt: "Pausa activa en los puestos de trabajo de una empresa" },
+  { src: coverRiver.url, alt: "Equipo celebrando junto al río durante una salida corporativa" },
+  { src: coverForest.url, alt: "Equipo recorriendo un sendero entre pinos" },
+  { src: coverTalk.url, alt: "Profesional de Aptitud Fit dando una charla de bienestar" },
 ];
 
 const SERVICES = [
   {
     icon: Activity,
     title: "Pausas activas",
-    image: heroPausas,
+    photos: [HERO_SLIDES[0], HERO_SLIDES[1]],
     description:
       "Sesiones cortas de 10 a 15 minutos dentro de la jornada laboral, guiadas por profesores de educación física. Trabajamos movilidad, elongación y respiración en el mismo puesto de trabajo, sin necesidad de cambiarse de ropa ni de espacio.",
     items: [
@@ -124,7 +132,7 @@ const SERVICES = [
   {
     icon: Mic,
     title: "Charlas de bienestar",
-    image: heroCharlas,
+    photos: [HERO_SLIDES[4], { src: heroCharlas, alt: "Charla de bienestar para equipos" }],
     description:
       "Encuentros dinámicos de 45 a 60 minutos donde abordamos salud física, mental y hábitos cotidianos con un lenguaje simple y aplicable. Cada charla se arma sobre el diagnóstico previo del equipo y termina con acciones concretas.",
     items: [
@@ -136,7 +144,7 @@ const SERVICES = [
   {
     icon: Mountain,
     title: "Trekking",
-    image: heroOutdoor,
+    photos: [],
     description:
       "Salidas de trekking y experiencias en la naturaleza pensadas para todos los niveles físicos. Coordinamos logística, guías y seguridad para que el equipo sólo tenga que disfrutar y conectar fuera de la oficina.",
     items: [
@@ -148,7 +156,7 @@ const SERVICES = [
   {
     icon: Users,
     title: "Team building",
-    image: teamBuildingImg,
+    photos: [{ src: teamBuildingImg, alt: "Dinámica de team building" }, { src: heroPausas, alt: "Actividad grupal de integración para equipos" }],
     description:
       "Juegos y desafíos grupales diseñados para romper barreras entre áreas y fortalecer la comunicación. Cada dinámica se cierra con una reflexión guiada para llevar el aprendizaje al día a día laboral.",
     items: [
@@ -208,6 +216,7 @@ function HeroCarousel() {
   const [index, setIndex] = useState(0);
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const id = setInterval(() => setIndex((i) => (i + 1) % HERO_SLIDES.length), 4500);
     return () => clearInterval(id);
   }, []);
@@ -221,20 +230,24 @@ function HeroCarousel() {
           alt={s.alt}
           width={1600}
           height={1000}
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
+          aria-hidden={i !== index}
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 motion-reduce:transition-none ${
             i === index ? "opacity-100" : "opacity-0"
           }`}
         />
       ))}
       <div className="absolute inset-x-0 bottom-0 flex justify-center gap-2 bg-gradient-to-t from-background/70 to-transparent p-4">
         {HERO_SLIDES.map((s, i) => (
-          <button
+          <Button
+            variant="ghost"
             key={s.src}
             type="button"
             aria-label={`Ver imagen ${i + 1}`}
+            aria-pressed={i === index}
+            title={`Ver imagen ${i + 1}`}
             onClick={() => setIndex(i)}
-            className={`h-1.5 rounded-full transition-all ${
-              i === index ? "w-8 bg-primary" : "w-3 bg-foreground/40"
+            className={`h-1.5 min-h-0 rounded-full p-0 transition-all ${
+              i === index ? "w-8 bg-primary hover:bg-primary" : "w-3 bg-foreground/40 hover:bg-foreground/60"
             }`}
           />
         ))}
@@ -249,14 +262,7 @@ function ServiceCard({ service }: { service: (typeof SERVICES)[number] }) {
 
   return (
     <div className="overflow-hidden rounded-xl border border-border bg-card">
-      {service.title === "Trekking" ? <TrekkingGallery /> : <img
-        src={service.image}
-        alt={service.title}
-        width={1200}
-        height={800}
-        loading="lazy"
-        className="h-44 w-full object-cover"
-      />}
+      {service.title === "Trekking" ? <TrekkingGallery /> : <ServiceGallery photos={service.photos} name={service.title} />}
       <div className="p-7">
         <div className="flex items-center gap-3">
           <Icon className="h-5 w-5 text-primary" />

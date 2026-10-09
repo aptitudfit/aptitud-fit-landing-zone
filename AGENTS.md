@@ -9,5 +9,6 @@
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
 
-- Keep uploaded trekking experience media in the service-specific TrekkingGallery, separate from hero slides, to prevent cross-section photo reuse.
+- Keep the original trekking photo collection in the service-specific TrekkingGallery, separate from newly supplied hero slides, to prevent unintended cross-section photo reuse.
+- Use ServiceGallery for service photo playback and controls, keeping service-specific photo collections separate so automatic navigation stays consistent.
 - Display client logos inside fixed-height, vertically centered strip slots; size the images independently of slot spacing to preserve consistent alignment.

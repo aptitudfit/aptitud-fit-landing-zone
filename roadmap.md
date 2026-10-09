@@ -2,3 +2,5 @@
 - [x] Add the two uploaded company logos and enlarge the client strip.
 - [x] Show the four experience photos only in the trekking service.
 - [x] Verify the client strip and trekking photo controls.
+- [x] Replace the opening slideshow with the five newly supplied photos.
+- [x] Enable automatic slides in every service gallery and verify playback.
