@@ -33,18 +33,24 @@ import client7 from "@/assets/clients/client-7.png.asset.json";
 import client8 from "@/assets/clients/client-8.png.asset.json";
 import client9 from "@/assets/clients/client-9.png.asset.json";
 import client10 from "@/assets/clients/client-10.png.asset.json";
+import systelWordmark from "@/assets/clients/systel-wordmark.png.asset.json";
+import santex from "@/assets/clients/santex.png.asset.json";
+import morConsulting from "@/assets/clients/mor-consulting.png.asset.json";
+import { TrekkingGallery } from "@/components/trekking-gallery";
 
 const CLIENT_LOGOS = [
-  { src: client1.url, name: "Systel", cls: "h-11 md:h-[52px]" },
-  { src: client2.url, name: "Rapiboy", cls: "h-12 md:h-14" },
-  { src: client3.url, name: "MB Consultor de Líderes y Negocios", cls: "h-9 md:h-11" },
-  { src: client4.url, name: "Cliente corporativo", cls: "h-9 md:h-11" },
-  { src: client5.url, name: "Getzwork", cls: "h-5 md:h-6" },
-  { src: client6.url, name: "Ayassa Fombella", cls: "h-11 md:h-[52px]" },
-  { src: client7.url, name: "Grupo Contemas", cls: "h-7 md:h-8" },
-  { src: client8.url, name: "Nobis Medical", cls: "h-6 md:h-7" },
-  { src: client9.url, name: "Proaco", cls: "h-7 md:h-8" },
-  { src: client10.url, name: "Universidad Siglo 21", cls: "h-8 md:h-9" },
+  { src: systelWordmark.url, name: "Systel", cls: "h-8 md:h-10" },
+  { src: client2.url, name: "Rapiboy", cls: "h-16 md:h-20" },
+  { src: client3.url, name: "MB Consultor de Líderes y Negocios", cls: "h-12 md:h-14" },
+  { src: client4.url, name: "Cliente corporativo", cls: "h-12 md:h-14" },
+  { src: client5.url, name: "Getzwork", cls: "h-7 md:h-8" },
+  { src: client6.url, name: "Ayassa Fombella", cls: "h-14 md:h-16" },
+  { src: client7.url, name: "Grupo Contemas", cls: "h-10 md:h-11" },
+  { src: client8.url, name: "Nobis Medical", cls: "h-8 md:h-9" },
+  { src: client9.url, name: "Proaco", cls: "h-9 md:h-10" },
+  { src: client10.url, name: "Universidad Siglo 21", cls: "h-11 md:h-12" },
+  { src: santex.url, name: "Santex", cls: "h-9 md:h-11" },
+  { src: morConsulting.url, name: "Mor Consulting Group", cls: "h-16 md:h-20" },
 ];
 
 const SEO_TITLE =
@@ -130,7 +136,7 @@ const SERVICES = [
   },
   {
     icon: Mountain,
-    title: "Actividades outdoor",
+    title: "Trekking",
     image: heroOutdoor,
     description:
       "Salidas de trekking y experiencias en la naturaleza pensadas para todos los niveles físicos. Coordinamos logística, guías y seguridad para que el equipo sólo tenga que disfrutar y conectar fuera de la oficina.",
@@ -244,14 +250,14 @@ function ServiceCard({ service }: { service: (typeof SERVICES)[number] }) {
 
   return (
     <div className="overflow-hidden rounded-xl border border-border bg-card">
-      <img
+      {service.title === "Trekking" ? <TrekkingGallery /> : <img
         src={service.image}
         alt={service.title}
         width={1200}
         height={800}
         loading="lazy"
         className="h-44 w-full object-cover"
-      />
+      />}
       <div className="p-7">
         <div className="flex items-center gap-3">
           <Icon className="h-5 w-5 text-primary" />
@@ -560,13 +566,13 @@ function Landing() {
             <div className="marquee flex w-max items-center">
               {[...Array(2)].flatMap((_, r) =>
                 CLIENT_LOGOS.map((c) => (
-                  <img
+                  <div
                     key={`${r}-${c.name}`}
-                    src={c.src}
-                    alt={c.name}
-                    loading="lazy"
-                    className={`w-auto shrink-0 object-contain px-8 opacity-85 transition-opacity duration-300 hover:opacity-100 md:px-12 ${c.cls}`}
-                  />
+                    className="flex h-28 shrink-0 items-center justify-center px-8 md:h-32 md:px-12"
+                    aria-hidden={r === 1 ? true : undefined}
+                  >
+                    <img src={c.src} alt={r === 0 ? c.name : ""} loading="lazy" className={`w-auto max-w-64 shrink-0 object-contain md:max-w-80 ${c.cls}`} />
+                  </div>
                 )),
               )}
             </div>
