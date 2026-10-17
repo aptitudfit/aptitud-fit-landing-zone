@@ -136,7 +136,7 @@ const SERVICES = [
     title: "Charlas de bienestar",
     photos: [
       { src: charlasNutricion.url, alt: "Charla de nutrición de Aptitud Fit con ejemplos de platos saludables proyectados" },
-      { src: charlasProyector.url, alt: "Equipo posando junto a la proyección del programa integral de Aptitud Fit" },
+      { src: charlasProyector.url, alt: "Equipo posando junto a la proyección del programa integral de Aptitud Fit", position: "object-[50%_35%]" },
     ],
     description:
       "Encuentros dinámicos de 45 a 60 minutos donde abordamos salud física, mental y hábitos cotidianos con un lenguaje simple y aplicable. Cada charla se arma sobre el diagnóstico previo del equipo y termina con acciones concretas.",
@@ -162,7 +162,7 @@ const SERVICES = [
     icon: Users,
     title: "Team building",
     photos: [
-      { src: teamSillaPhoto.url, alt: "Equipo de Aptitud Fit avanzando por un sendero con una silla de ruedas todo terreno" },
+      { src: teamSillaPhoto.url, alt: "Equipo de Aptitud Fit avanzando por un sendero con una silla de ruedas todo terreno", position: "object-[50%_35%]" },
       { src: teamGroupPhoto.url, alt: "Grupo de Aptitud Fit con su bandera en una actividad inclusiva de team building" },
     ],
     description:
