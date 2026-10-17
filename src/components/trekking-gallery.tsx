@@ -12,5 +12,5 @@ const PHOTOS = [
 ];
 
 export function TrekkingGallery() {
-  return <ServiceGallery photos={PHOTOS} name="trekking" thumbnails />;
+  return <ServiceGallery photos={PHOTOS} name="trekking" />;
 }
