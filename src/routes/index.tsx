@@ -22,6 +22,7 @@ import teamGroupPhoto from "@/assets/services/team-building-grupo.jpg.asset.json
 import teamSillaPhoto from "@/assets/services/team-building-silla.jpg.asset.json";
 import charlasNutricion from "@/assets/services/charlas-nutricion.jpg.asset.json";
 import charlasProyector from "@/assets/services/charlas-proyector.jpg.asset.json";
+import charlasCardio from "@/assets/services/charlas-cardio.jpg.asset.json";
 import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
 import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
 import client2 from "@/assets/clients/client-2.png.asset.json";
@@ -136,7 +137,8 @@ const SERVICES = [
     title: "Charlas de bienestar",
     photos: [
       { src: charlasNutricion.url, alt: "Charla de nutrición de Aptitud Fit con ejemplos de platos saludables proyectados" },
-      { src: charlasProyector.url, alt: "Equipo posando junto a la proyección del programa integral de Aptitud Fit" },
+      { src: charlasProyector.url, alt: "Equipo posando junto a la proyección del programa integral de Aptitud Fit", position: "object-[50%_35%]" },
+      { src: charlasCardio.url, alt: "Charla de bienestar de Aptitud Fit sobre efectos cardiovasculares", position: "object-[50%_35%]" },
     ],
     description:
       "Encuentros dinámicos de 45 a 60 minutos donde abordamos salud física, mental y hábitos cotidianos con un lenguaje simple y aplicable. Cada charla se arma sobre el diagnóstico previo del equipo y termina con acciones concretas.",
@@ -162,7 +164,7 @@ const SERVICES = [
     icon: Users,
     title: "Team building",
     photos: [
-      { src: teamSillaPhoto.url, alt: "Equipo de Aptitud Fit avanzando por un sendero con una silla de ruedas todo terreno" },
+      { src: teamSillaPhoto.url, alt: "Equipo de Aptitud Fit avanzando por un sendero con una silla de ruedas todo terreno", position: "object-[50%_35%]" },
       { src: teamGroupPhoto.url, alt: "Grupo de Aptitud Fit con su bandera en una actividad inclusiva de team building" },
     ],
     description:

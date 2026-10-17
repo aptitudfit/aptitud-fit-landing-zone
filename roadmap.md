@@ -6,4 +6,5 @@
 - [x] Enable automatic slides in every service gallery and verify playback.
 - [x] Add the stage photo to Pausas activas and replace Team building photos with the uploaded group photo.
 - [x] Remove the artificial talk photo.
-- [ ] Add the Aptitud Fit backdrop and Siglo 21 flag photos once JPG/PNG versions of the HEIC uploads are supplied.
+- [x] Show a single photo in the trekking service and remove its row of small thumbnails.
+- [x] Add the remaining Aptitud Fit talk photo from the HEIC uploads to Charlas de bienestar.
