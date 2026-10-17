@@ -37,6 +37,7 @@ import client10 from "@/assets/clients/client-10.png.asset.json";
 import systelWordmark from "@/assets/clients/systel-wordmark.png.asset.json";
 import santex from "@/assets/clients/santex.png.asset.json";
 import morConsulting from "@/assets/clients/mor-consulting.png.asset.json";
+import trekMate from "@/assets/trekking-4.jpg.asset.json";
 import { TrekkingGallery } from "@/components/trekking-gallery";
 import { ServiceGallery } from "@/components/service-gallery";
 import { Button } from "@/components/ui/button";
@@ -166,6 +167,7 @@ const SERVICES = [
     photos: [
       { src: teamSillaPhoto.url, alt: "Equipo de Aptitud Fit avanzando por un sendero con una silla de ruedas todo terreno", position: "object-[50%_35%]" },
       { src: teamGroupPhoto.url, alt: "Grupo de Aptitud Fit con su bandera en una actividad inclusiva de team building" },
+      { src: trekMate.url, alt: "Participantes compartiendo un mate durante una jornada de team building" },
     ],
     description:
       "Juegos y desafíos grupales diseñados para romper barreras entre áreas y fortalecer la comunicación. Cada dinámica se cierra con una reflexión guiada para llevar el aprendizaje al día a día laboral.",
@@ -178,48 +180,14 @@ const SERVICES = [
 ];
 
 const TESTIMONIALS = [
-  {
-    name: "Carolina Méndez",
-    role: "Jefa de RRHH",
-    company: "Grupo Andina",
-    quote:
-      "Las pausas activas cambiaron el clima de la oficina. En tres meses bajaron notablemente las consultas por dolores de espalda y el equipo espera cada sesión.",
-  },
-  {
-    name: "Martín Fernández",
-    role: "Gerente de Operaciones",
-    company: "Tecnored SA",
-    quote:
-      "Arrancamos con una charla de manejo del estrés y terminamos armando un cronograma anual. Muy profesionales y flexibles con nuestros turnos rotativos.",
-  },
-  {
-    name: "Luciana Ortiz",
-    role: "Responsable de Cultura",
-    company: "Vento Logística",
-    quote:
-      "El trekking fue el mejor team building que hicimos. Volvimos con el equipo mucho más unido y con ganas de repetir.",
-  },
-  {
-    name: "Diego Salas",
-    role: "Director",
-    company: "Estudio Salas & Asoc.",
-    quote:
-      "Somos un equipo chico y aun así armaron un programa a medida. La relación costo-beneficio es enorme.",
-  },
-  {
-    name: "Paula Ríos",
-    role: "Coordinadora de Bienestar",
-    company: "Clínica del Valle",
-    quote:
-      "Los reportes de participación nos sirvieron un montón para mostrar resultados concretos a la dirección.",
-  },
-  {
-    name: "Javier Núñez",
-    role: "People & Culture",
-    company: "Nexa Digital",
-    quote:
-      "Con equipo remoto pensábamos que no iba a funcionar y las sesiones virtuales tienen mejor asistencia que las reuniones internas.",
-  },
+  { name: "Una experiencia completa, diferente y relajada", quote: "Destaco que el servicio fue con todo incluido, desde el traslado hasta la comida y bebida, permitiendo una experiencia completa. Es una acción diferente y relajada que permite conocernos con nuestros compañeros en otro ámbito y eso suma al equipo.", role: "Colaborador", company: "Grupo Proaco" },
+  { name: "Superó las expectativas, sin dudas lo recomendamos", quote: "La jornada superó las expectativas: muy buena la atención de los guías, la calidad de la comida, regalitos, y sobre todo la buena onda lograda entre todos. Sin dudas lo vamos a recomendar.", role: "Colaborador", company: "Rapiboy" },
+  { name: "Inclusivo, adaptado y para compartir con la familia", quote: "Una actividad diferente a lo que tradicionalmente se organiza. Permite que interactuemos no solo con nuestros compañeros, sino también con sus familias, además de permitirnos conocer un lugar hermoso tan cerca de casa.", role: "Colaborador", company: "Contemas" },
+  { name: "Un logro: se sumó el 100% del equipo", quote: "Excelente experiencia. Se adaptaron a nuestras preferencias de lugar, día, horario y complejidad. Cumplieron de diez con las restricciones alimentarias y consiguieron la silla/bici adaptada. Las dinámicas estuvieron buenísimas y toda la gente se sumó; nunca pasa que todos se sumen, así que fue un verdadero logro.", role: "Equipo de RRHH", company: "Santex" },
+  { name: "Para movernos, despejarnos y recargar energía", quote: "Estoy muy contento con las dinámicas y ejercicios de las pausas activas. Me parecen una iniciativa excelente para movernos, despejarnos y recargar energía durante la jornada. Son actividades entretenidas, fáciles de seguir y realmente se sienten los beneficios físicos y mentales.", role: "Colaborador", company: "Universidad Siglo 21" },
+  { name: "Espacios necesarios y un gran clima de grupo", quote: "Son espacios muy necesarios para hacernos conscientes de la atención al cuerpo durante la jornada laboral. Destaco la diversidad de actividades y el buen clima que crea Cristian en cada grupo.", role: "Colaborador", company: "Systel" },
+  { name: "Muy útil, práctico y con excelente ambiente", quote: "El taller me pareció muy útil y aplicable a mi trabajo. Estuvo bien organizado y los profesionales a cargo demostraron mucho profesionalismo. Fomentaron la participación durante toda la actividad, generando un ambiente muy cómodo.", role: "Colaborador · Taller de Actividad Física", company: "Grupo Proaco" },
+  { name: "Herramientas reales para mejorar la alimentación diaria", quote: "Me gustó mucho porque pude identificar mis buenos y malos hábitos. En base a los ejemplos prácticos que nos dio Juli, pude mejorar mi alimentación cotidiana.", role: "Colaborador · Taller de Nutrición", company: "Contemas" },
 ];
 
 function HeroCarousel() {
@@ -549,11 +517,11 @@ function Landing() {
                 className="flex h-full flex-col rounded-xl border border-border bg-card p-7"
               >
                 <Quote className="h-6 w-6 text-primary" />
-                <blockquote className="mt-5 flex-1 text-sm leading-relaxed text-foreground/80">
+                <p className="mt-5 text-lg text-foreground">{t.name}</p>
+                <blockquote className="mt-3 flex-1 text-sm leading-relaxed text-foreground/80">
                   “{t.quote}”
                 </blockquote>
                 <figcaption className="mt-6 border-t border-border pt-4">
-                  <p className="text-base text-foreground">{t.name}</p>
                   <p className="text-xs text-foreground/60">{t.role}</p>
                   <p className="mt-1 text-sm font-medium text-primary">{t.company}</p>
                 </figcaption>
@@ -578,7 +546,7 @@ function Landing() {
                 "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
             }}
           >
-            <div className="marquee flex w-max items-center">
+            <div className="marquee flex w-max items-center will-change-transform [transform:translate3d(0,0,0)]">
               {[...Array(2)].flatMap((_, r) =>
                 CLIENT_LOGOS.map((c) => (
                   <div
@@ -586,7 +554,7 @@ function Landing() {
                     className="flex h-28 shrink-0 items-center justify-center px-8 md:h-32 md:px-12"
                     aria-hidden={r === 1 ? true : undefined}
                   >
-                    <img src={c.src} alt={r === 0 ? c.name : ""} loading="lazy" className={`w-auto max-w-64 shrink-0 object-contain md:max-w-80 ${c.cls}`} />
+                    <img src={c.src} alt={r === 0 ? c.name : ""} loading="eager" decoding="async" className={`w-auto max-w-64 shrink-0 object-contain md:max-w-80 ${c.cls}`} />
                   </div>
                 )),
               )}
