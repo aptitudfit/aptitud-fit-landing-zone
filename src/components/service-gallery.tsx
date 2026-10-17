@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export type GalleryPhoto = { src: string; alt: string };
 
-export function ServiceGallery({ photos, name, thumbnails = false }: { photos: GalleryPhoto[]; name: string; thumbnails?: boolean }) {
+export function ServiceGallery({ photos, name, thumbnails = false, position = "object-center" }: { photos: GalleryPhoto[]; name: string; thumbnails?: boolean; position?: string }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
 
