@@ -383,7 +383,7 @@ function Landing() {
       <div className="border-b border-border/60 bg-secondary/20 py-6">
         <div className="mx-auto max-w-7xl px-6 text-center">
           <p className="text-sm text-foreground/70">
-            Equipos de trabajo más sanos, con menos ausentismo y mejor clima laboral.
+            Equipos de trabajo más sanos.
           </p>
         </div>
       </div>
