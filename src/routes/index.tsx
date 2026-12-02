@@ -48,7 +48,7 @@ import coverForest from "@/assets/covers/equipo-sendero.jpg.asset.json";
 import coverTalk from "@/assets/covers/charla-equipo.jpg.asset.json";
 
 const CLIENT_LOGOS = [
-  { src: systelWordmark.url, name: "Systel", cls: "h-8 md:h-10" },
+  { src: systelWordmark.url, name: "Systel", cls: "h-7 md:h-8" },
   { src: client2.url, name: "Rapiboy", cls: "h-16 md:h-20" },
   { src: client3.url, name: "MB Consultor de Líderes y Negocios", cls: "h-12 md:h-14" },
   { src: client4.url, name: "Cliente corporativo", cls: "h-12 md:h-14" },
@@ -58,7 +58,7 @@ const CLIENT_LOGOS = [
   { src: client8.url, name: "Nobis Medical", cls: "h-8 md:h-9" },
   { src: client9.url, name: "Proaco", cls: "h-9 md:h-10" },
   { src: client10.url, name: "Universidad Siglo 21", cls: "h-11 md:h-12" },
-  { src: santex.url, name: "Santex", cls: "h-9 md:h-11" },
+  { src: santex.url, name: "Santex", cls: "h-7 md:h-8" },
   { src: morConsulting.url, name: "Mor Consulting Group", cls: "h-16 md:h-20" },
 ];
 
@@ -493,6 +493,38 @@ function Landing() {
         </div>
       </section>
 
+      {/* CLIENTES */}
+      <section className="border-b border-border/60 bg-secondary/20 py-16">
+        <div className="mx-auto max-w-7xl px-6">
+          <p className="text-center text-sm text-foreground/70">
+            Empresas que ya confiaron en nosotros
+          </p>
+          <div
+            className="mt-10 overflow-hidden"
+            style={{
+              WebkitMaskImage:
+                "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+              maskImage:
+                "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+            }}
+          >
+            <div className="marquee flex w-max items-center will-change-transform [transform:translate3d(0,0,0)]">
+              {[...Array(2)].flatMap((_, r) =>
+                CLIENT_LOGOS.map((c) => (
+                  <div
+                    key={`${r}-${c.name}`}
+                    className="flex h-28 shrink-0 items-center justify-center px-8 md:h-32 md:px-12"
+                    aria-hidden={r === 1 ? true : undefined}
+                  >
+                    <img src={c.src} alt={r === 0 ? c.name : ""} loading="eager" decoding="async" className={`w-auto max-w-64 shrink-0 object-contain md:max-w-80 ${c.cls}`} />
+                  </div>
+                )),
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* TESTIMONIOS */}
       <section id="testimonios" className="border-b border-border/60 py-24">
         <div className="mx-auto max-w-7xl px-6">
@@ -527,38 +559,6 @@ function Landing() {
                 </figcaption>
               </figure>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CLIENTES */}
-      <section className="border-b border-border/60 bg-secondary/20 py-16">
-        <div className="mx-auto max-w-7xl px-6">
-          <p className="text-center text-sm text-foreground/70">
-            Empresas que ya confiaron en nosotros
-          </p>
-          <div
-            className="mt-10 overflow-hidden"
-            style={{
-              WebkitMaskImage:
-                "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
-              maskImage:
-                "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
-            }}
-          >
-            <div className="marquee flex w-max items-center will-change-transform [transform:translate3d(0,0,0)]">
-              {[...Array(2)].flatMap((_, r) =>
-                CLIENT_LOGOS.map((c) => (
-                  <div
-                    key={`${r}-${c.name}`}
-                    className="flex h-28 shrink-0 items-center justify-center px-8 md:h-32 md:px-12"
-                    aria-hidden={r === 1 ? true : undefined}
-                  >
-                    <img src={c.src} alt={r === 0 ? c.name : ""} loading="eager" decoding="async" className={`w-auto max-w-64 shrink-0 object-contain md:max-w-80 ${c.cls}`} />
-                  </div>
-                )),
-              )}
-            </div>
           </div>
         </div>
       </section>

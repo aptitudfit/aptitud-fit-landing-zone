@@ -8,3 +8,5 @@
 - [x] Remove the artificial talk photo.
 - [x] Show a single photo in the trekking service and remove its row of small thumbnails.
 - [x] Add the remaining Aptitud Fit talk photo from the HEIC uploads to Charlas de bienestar.
+- [x] Move the client logo strip above the testimonials section.
+- [x] Resize the Systel and Santex logos to match the rest of the strip.
