@@ -23,7 +23,6 @@ import teamSillaPhoto from "@/assets/services/team-building-silla.jpg.asset.json
 import charlasNutricion from "@/assets/services/charlas-nutricion.jpg.asset.json";
 import charlasProyector from "@/assets/services/charlas-proyector.jpg.asset.json";
 import charlasCardio from "@/assets/services/charlas-cardio.jpg.asset.json";
-import logoAsset from "@/assets/aptitud-fit-logo-stacked.png.asset.json";
 import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
 import client2 from "@/assets/clients/client-2.png.asset.json";
 import client3 from "@/assets/clients/client-3.png.asset.json";
