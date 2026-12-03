@@ -17,48 +17,49 @@ import {
   Quote,
   Send,
 } from "lucide-react";
-import stagePhoto from "@/assets/services/pausas-escenario.jpg.asset.json";
-import teamGroupPhoto from "@/assets/services/team-building-grupo.jpg.asset.json";
-import teamSillaPhoto from "@/assets/services/team-building-silla.jpg.asset.json";
-import charlasNutricion from "@/assets/services/charlas-nutricion.jpg.asset.json";
-import charlasProyector from "@/assets/services/charlas-proyector.jpg.asset.json";
-import charlasCardio from "@/assets/services/charlas-cardio.jpg.asset.json";
-import logoHorizontal from "@/assets/aptitud-fit-logo-horizontal.png.asset.json";
-import client2 from "@/assets/clients/client-2.png.asset.json";
-import client3 from "@/assets/clients/client-3.png.asset.json";
-import client4 from "@/assets/clients/client-4.png.asset.json";
-import client5 from "@/assets/clients/client-5.png.asset.json";
-import client6 from "@/assets/clients/client-6.png.asset.json";
-import client7 from "@/assets/clients/client-7.png.asset.json";
-import client8 from "@/assets/clients/client-8.png.asset.json";
-import client9 from "@/assets/clients/client-9.png.asset.json";
-import client10 from "@/assets/clients/client-10.png.asset.json";
-import systelWordmark from "@/assets/clients/systel-wordmark.png.asset.json";
-import santex from "@/assets/clients/santex.png.asset.json";
-import morConsulting from "@/assets/clients/mor-consulting.png.asset.json";
-import trekMate from "@/assets/trekking-4.jpg.asset.json";
 import { TrekkingGallery } from "@/components/trekking-gallery";
 import { ServiceGallery } from "@/components/service-gallery";
 import { Button } from "@/components/ui/button";
-import coverGroup from "@/assets/covers/pausa-grupal.jpg.asset.json";
-import coverOffice from "@/assets/covers/pausa-oficina.jpg.asset.json";
-import coverRiver from "@/assets/covers/equipo-rio.jpg.asset.json";
-import coverForest from "@/assets/covers/equipo-sendero.jpg.asset.json";
-import coverTalk from "@/assets/covers/charla-equipo.jpg.asset.json";
+
+const stagePhoto = "/assets/services/pausas-escenario.jpg";
+const teamGroupPhoto = "/assets/services/team-building-grupo.jpg";
+const teamSillaPhoto = "/assets/services/team-building-silla.jpg";
+const charlasNutricion = "/assets/services/charlas-nutricion.jpg";
+const charlasProyector = "/assets/services/charlas-proyector.jpg";
+const charlasCardio = "/assets/services/charlas-cardio.jpg";
+const logoHorizontal = "/assets/aptitud-fit-logo-horizontal.png";
+const client2 = "/assets/clients/client-2.png";
+const client3 = "/assets/clients/client-3.png";
+const client4 = "/assets/clients/client-4.png";
+const client5 = "/assets/clients/client-5.png";
+const client6 = "/assets/clients/client-6.png";
+const client7 = "/assets/clients/client-7.png";
+const client8 = "/assets/clients/client-8.png";
+const client9 = "/assets/clients/client-9.png";
+const client10 = "/assets/clients/client-10.png";
+const systelWordmark = "/assets/clients/systel-wordmark.png";
+const santex = "/assets/clients/santex.png";
+const morConsulting = "/assets/clients/mor-consulting.png";
+const trekMate = "/assets/trekking-4.jpg";
+const coverGroup = "/assets/covers/pausa-grupal.jpg";
+const coverOffice = "/assets/covers/pausa-oficina.jpg";
+const coverRiver = "/assets/covers/equipo-rio.jpg";
+const coverForest = "/assets/covers/equipo-sendero.jpg";
+const coverTalk = "/assets/covers/charla-equipo.jpg";
 
 const CLIENT_LOGOS = [
-  { src: systelWordmark.url, name: "Systel", cls: "h-7 md:h-8" },
-  { src: client2.url, name: "Rapiboy", cls: "h-16 md:h-20" },
-  { src: client3.url, name: "MB Consultor de Líderes y Negocios", cls: "h-12 md:h-14" },
-  { src: client4.url, name: "Cliente corporativo", cls: "h-12 md:h-14" },
-  { src: client5.url, name: "Getzwork", cls: "h-7 md:h-8" },
-  { src: client6.url, name: "Ayassa Fombella", cls: "h-14 md:h-16" },
-  { src: client7.url, name: "Grupo Contemas", cls: "h-10 md:h-11" },
-  { src: client8.url, name: "Nobis Medical", cls: "h-8 md:h-9" },
-  { src: client9.url, name: "Proaco", cls: "h-9 md:h-10" },
-  { src: client10.url, name: "Universidad Siglo 21", cls: "h-11 md:h-12" },
-  { src: santex.url, name: "Santex", cls: "h-7 md:h-8" },
-  { src: morConsulting.url, name: "Mor Consulting Group", cls: "h-16 md:h-20" },
+  { src: systelWordmark, name: "Systel", cls: "h-7 md:h-8" },
+  { src: client2, name: "Rapiboy", cls: "h-16 md:h-20" },
+  { src: client3, name: "MB Consultor de Líderes y Negocios", cls: "h-12 md:h-14" },
+  { src: client4, name: "Cliente corporativo", cls: "h-12 md:h-14" },
+  { src: client5, name: "Getzwork", cls: "h-7 md:h-8" },
+  { src: client6, name: "Ayassa Fombella", cls: "h-14 md:h-16" },
+  { src: client7, name: "Grupo Contemas", cls: "h-10 md:h-11" },
+  { src: client8, name: "Nobis Medical", cls: "h-8 md:h-9" },
+  { src: client9, name: "Proaco", cls: "h-9 md:h-10" },
+  { src: client10, name: "Universidad Siglo 21", cls: "h-11 md:h-12" },
+  { src: santex, name: "Santex", cls: "h-7 md:h-8" },
+  { src: morConsulting, name: "Mor Consulting Group", cls: "h-16 md:h-20" },
 ];
 
 const SEO_TITLE =
@@ -112,18 +113,18 @@ export const Route = createFileRoute("/")({
 const WHATSAPP = "https://wa.me/5493512585654";
 
 const HERO_SLIDES = [
-  { src: coverGroup.url, alt: "Equipo participando en una pausa activa grupal con Aptitud Fit" },
-  { src: coverOffice.url, alt: "Pausa activa en los puestos de trabajo de una empresa" },
-  { src: coverRiver.url, alt: "Equipo celebrando junto al río durante una salida corporativa" },
-  { src: coverForest.url, alt: "Equipo recorriendo un sendero entre pinos" },
-  { src: coverTalk.url, alt: "Profesional de Aptitud Fit dando una charla de bienestar" },
+  { src: coverGroup, alt: "Equipo participando en una pausa activa grupal con Aptitud Fit" },
+  { src: coverOffice, alt: "Pausa activa en los puestos de trabajo de una empresa" },
+  { src: coverRiver, alt: "Equipo celebrando junto al río durante una salida corporativa" },
+  { src: coverForest, alt: "Equipo recorriendo un sendero entre pinos" },
+  { src: coverTalk, alt: "Profesional de Aptitud Fit dando una charla de bienestar" },
 ];
 
 const SERVICES = [
   {
     icon: Activity,
     title: "Pausas activas",
-    photos: [{ src: stagePhoto.url, alt: "Pausa activa de Aptitud Fit en el escenario de Universidad Siglo 21" }, HERO_SLIDES[0], HERO_SLIDES[1]],
+    photos: [{ src: stagePhoto, alt: "Pausa activa de Aptitud Fit en el escenario de Universidad Siglo 21" }, HERO_SLIDES[0], HERO_SLIDES[1]],
     description:
       "Sesiones cortas de 10 a 15 minutos dentro de la jornada laboral, guiadas por profesores de educación física. Trabajamos movilidad, elongación y respiración en el mismo puesto de trabajo, sin necesidad de cambiarse de ropa ni de espacio.",
     items: [
@@ -136,9 +137,9 @@ const SERVICES = [
     icon: Mic,
     title: "Charlas de bienestar",
     photos: [
-      { src: charlasNutricion.url, alt: "Charla de nutrición de Aptitud Fit con ejemplos de platos saludables proyectados" },
-      { src: charlasProyector.url, alt: "Equipo posando junto a la proyección del programa integral de Aptitud Fit", position: "object-[50%_35%]" },
-      { src: charlasCardio.url, alt: "Charla de bienestar de Aptitud Fit sobre efectos cardiovasculares", position: "object-[50%_35%]" },
+      { src: charlasNutricion, alt: "Charla de nutrición de Aptitud Fit con ejemplos de platos saludables proyectados" },
+      { src: charlasProyector, alt: "Equipo posando junto a la proyección del programa integral de Aptitud Fit", position: "object-[50%_35%]" },
+      { src: charlasCardio, alt: "Charla de bienestar de Aptitud Fit sobre efectos cardiovasculares", position: "object-[50%_35%]" },
     ],
     description:
       "Encuentros dinámicos de 45 a 60 minutos donde abordamos salud física, mental y hábitos cotidianos con un lenguaje simple y aplicable. Cada charla se arma sobre el diagnóstico previo del equipo y termina con acciones concretas.",
@@ -164,9 +165,9 @@ const SERVICES = [
     icon: Users,
     title: "Team building",
     photos: [
-      { src: teamSillaPhoto.url, alt: "Equipo de Aptitud Fit avanzando por un sendero con una silla de ruedas todo terreno", position: "object-[50%_35%]" },
-      { src: teamGroupPhoto.url, alt: "Grupo de Aptitud Fit con su bandera en una actividad inclusiva de team building" },
-      { src: trekMate.url, alt: "Participantes compartiendo un mate durante una jornada de team building" },
+      { src: teamSillaPhoto, alt: "Equipo de Aptitud Fit avanzando por un sendero con una silla de ruedas todo terreno", position: "object-[50%_35%]" },
+      { src: teamGroupPhoto, alt: "Grupo de Aptitud Fit con su bandera en una actividad inclusiva de team building" },
+      { src: trekMate, alt: "Participantes compartiendo un mate durante una jornada de team building" },
     ],
     description:
       "Juegos y desafíos grupales diseñados para romper barreras entre áreas y fortalecer la comunicación. Cada dinámica se cierra con una reflexión guiada para llevar el aprendizaje al día a día laboral.",
@@ -354,7 +355,7 @@ function Landing() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
           <a href="#top" className="flex items-center gap-3">
             <img
-              src={logoHorizontal.url}
+              src={logoHorizontal}
               alt="Aptitud Fit — Siempre en movimiento"
               width={1955}
               height={560}
@@ -595,7 +596,7 @@ function Landing() {
       <footer className="border-t border-border py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 md:flex-row">
           <img
-            src={logoHorizontal.url}
+            src={logoHorizontal}
             alt="Aptitud Fit — Siempre en movimiento"
             width={1955}
             height={560}

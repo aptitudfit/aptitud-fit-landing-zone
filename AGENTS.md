@@ -12,3 +12,4 @@
 - Keep the original trekking photo collection in the service-specific TrekkingGallery, separate from newly supplied hero slides, to prevent unintended cross-section photo reuse.
 - Use ServiceGallery for service photo playback and controls, keeping service-specific photo collections separate so automatic navigation stays consistent.
 - Display client logos inside fixed-height, vertically centered strip slots; size the images independently of slot spacing to preserve consistent alignment.
+- Serve site imagery from `public/assets` with absolute `/assets/...` URLs instead of CDN pointer imports, so the same build works on Netlify and other static hosts.
