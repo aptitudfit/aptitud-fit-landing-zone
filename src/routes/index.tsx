@@ -462,8 +462,8 @@ function Landing() {
 
       {/* SERVICIOS */}
       <section id="servicios" className="border-b border-border/60 py-24">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6">
-          <div className="lg:mx-auto lg:max-w-2xl lg:text-center">
+        <div className="mx-auto grid max-w-7xl gap-12 px-6 md:grid-cols-[minmax(0,380px)_1fr]">
+          <div>
             <span className="text-xs font-medium uppercase tracking-[0.2em] text-primary">Servicios</span>
             <h2 className="mt-4 text-4xl leading-tight md:text-5xl">
               Lo que hacemos
@@ -482,7 +482,7 @@ function Landing() {
             </a>
           </div>
 
-          <div className="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2">
             {SERVICES.map((s) => (
               <ServiceCard key={s.title} service={s} />
             ))}
