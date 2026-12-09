@@ -79,19 +79,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "google-site-verification", content: "2hLQaGiicglbN4gPHZM4EdwB-zVYp1nExESDBZLwON4" },
-      { title: "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking en Córdoba" },
+      { title: "Aptitud Fit (aptitudfit) | Bienestar Corporativo y Pausas Activas en Córdoba" },
       {
         name: "description",
         content:
-          "Programas de bienestar corporativo en Córdoba: pausas activas laborales, charlas de salud y nutrición, trekking y team building para empresas. Solicitá tu diagnóstico sin costo.",
+          "Aptitud Fit — Bienestar corporativo en Córdoba, Argentina. Pausas activas laborales, charlas de salud y nutrición, trekking y team building para empresas.",
       },
       {
         name: "keywords",
         content:
-          "bienestar corporativo Córdoba, pausas activas empresas, pausas activas laborales, trekking corporativo Córdoba, team building empresas Córdoba, charlas de salud laboral, Aptitud Fit",
+          "Aptitud Fit, aptitudfit, aptitud fit cordoba, bienestar corporativo Córdoba, pausas activas empresas Córdoba, trekking corporativo Córdoba, team building empresas",
       },
       { name: "author", content: "Aptitud Fit" },
-      { property: "og:title", content: "APTITUD FIT — Bienestar Corporativo y Pausas Activas en Córdoba" },
+      { property: "og:site_name", content: "Aptitud Fit" },
+      { property: "og:title", content: "Aptitud Fit — Bienestar Corporativo y Pausas Activas en Córdoba" },
       {
         property: "og:description",
         content:
@@ -116,6 +117,26 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "icon", href: "/favicon.ico", sizes: "48x48" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          name: "Aptitud Fit",
+          alternateName: ["aptitudfit", "Aptitud Fit Córdoba"],
+          url: "https://aptitudfit.com.ar/",
+          telephone: "+5493512585654",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Córdoba",
+            addressRegion: "Córdoba",
+            addressCountry: "AR",
+          },
+          areaServed: "Córdoba, Argentina",
+        }),
+      },
     ],
   }),
   shellComponent: RootShell,
