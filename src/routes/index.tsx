@@ -62,10 +62,14 @@ const CLIENT_LOGOS = [
   { src: morConsulting, name: "Mor Consulting Group", cls: "h-16 md:h-20" },
 ];
 
+const SITE_URL = "https://aptitudfit.com.ar/";
 const SEO_TITLE =
-  "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking para Empresas";
+  "Aptitud Fit | Bienestar Corporativo, Pausas Activas y Trekking en Córdoba";
 const SEO_DESCRIPTION =
-  "Programas de pausas activas, charlas de bienestar y actividades outdoor para equipos. Reducí el ausentismo y mejorá el clima laboral con Aptitud Fit.";
+  "Programas de bienestar corporativo en Córdoba: pausas activas laborales, charlas de salud y nutrición, trekking y team building para empresas. Solicitá tu diagnóstico sin costo.";
+const OG_TITLE = "Aptitud Fit — Bienestar Corporativo y Pausas Activas en Córdoba";
+const OG_DESCRIPTION =
+  "Equipos más sanos, empresas más productivas. Programas modulares de pausas activas, charlas de bienestar y salidas outdoor.";
 
 export const Route = createFileRoute("/")({
   component: Landing,
@@ -73,37 +77,38 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: SEO_TITLE },
       { name: "description", content: SEO_DESCRIPTION },
-      { name: "keywords", content: "bienestar corporativo, pausas activas, charlas de bienestar, trekking empresas, team building, salud laboral, RRHH, clima laboral, Aptitud Fit" },
+      { name: "keywords", content: "bienestar corporativo Córdoba, pausas activas empresas, pausas activas laborales, trekking corporativo Córdoba, team building empresas Córdoba, charlas de salud laboral, Aptitud Fit" },
       { name: "robots", content: "index, follow" },
       { name: "author", content: "Aptitud Fit" },
-      { property: "og:title", content: SEO_TITLE },
-      { property: "og:description", content: SEO_DESCRIPTION },
+      { name: "google-site-verification", content: "2hLQaGiicglbN4gPHZM4EdwB-zVYp1nExESDBZLwON4" },
+      { property: "og:title", content: OG_TITLE },
+      { property: "og:description", content: OG_DESCRIPTION },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Aptitud Fit" },
       { property: "og:locale", content: "es_AR" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: SITE_URL },
+      { property: "og:image", content: "https://aptitudfit.com.ar/assets/covers/equipo-sendero.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: SEO_TITLE },
-      { name: "twitter:description", content: SEO_DESCRIPTION },
+      { name: "twitter:title", content: OG_TITLE },
+      { name: "twitter:description", content: OG_DESCRIPTION },
+      { name: "twitter:image", content: "https://aptitudfit.com.ar/assets/covers/equipo-sendero.jpg" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: SITE_URL }],
     scripts: [
       {
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "LocalBusiness",
+          "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
           name: "Aptitud Fit",
-          description: SEO_DESCRIPTION,
-          url: "/",
-          telephone: "+54 9 351 258-5654",
-          areaServed: "AR",
-          serviceType: [
-            "Pausas activas",
-            "Charlas de bienestar",
-            "Actividades outdoor corporativas",
-            "Team building",
-          ],
+          description:
+            "Programas de bienestar corporativo para empresas: pausas activas laborales, charlas de salud y nutrición, trekking corporativo y team building.",
+          url: "https://aptitudfit.com.ar",
+          telephone: "+5493512585654",
+          image: "https://aptitudfit.com.ar/assets/aptitud-fit-logo-horizontal.png",
+          address: { "@type": "PostalAddress", addressLocality: "Córdoba", addressRegion: "Córdoba", addressCountry: "AR" },
+          areaServed: { "@type": "City", name: "Córdoba, Argentina" },
+          serviceType: ["Pausas activas laborales", "Charlas de salud y nutrición", "Trekking corporativo", "Team building"],
         }),
       },
     ],
