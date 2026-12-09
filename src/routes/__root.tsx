@@ -78,22 +78,42 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking" },
-      { name: "description", content: "Programas de pausas activas, charlas de bienestar y actividades outdoor para equipos. Empresas más sanas y productivas con Aptitud Fit." },
+      { name: "google-site-verification", content: "2hLQaGiicglbN4gPHZM4EdwB-zVYp1nExESDBZLwON4" },
+      { title: "APTITUD FIT — Bienestar Corporativo, Pausas Activas y Trekking en Córdoba" },
+      {
+        name: "description",
+        content:
+          "Programas de bienestar corporativo en Córdoba: pausas activas laborales, charlas de salud y nutrición, trekking y team building para empresas. Solicitá tu diagnóstico sin costo.",
+      },
+      {
+        name: "keywords",
+        content:
+          "bienestar corporativo Córdoba, pausas activas empresas, pausas activas laborales, trekking corporativo Córdoba, team building empresas Córdoba, charlas de salud laboral, Aptitud Fit",
+      },
       { name: "author", content: "Aptitud Fit" },
-      { property: "og:title", content: "APTITUD FIT — Bienestar Corporativo" },
-      { property: "og:description", content: "Pausas activas, charlas de bienestar y trekking para equipos de trabajo." },
+      { property: "og:title", content: "APTITUD FIT — Bienestar Corporativo y Pausas Activas en Córdoba" },
+      {
+        property: "og:description",
+        content:
+          "Equipos más sanos, empresas más productivas. Programas modulares de pausas activas, charlas de bienestar y salidas outdoor en Córdoba.",
+      },
+      { property: "og:url", content: "https://aptitudfit.com.ar/" },
       { property: "og:type", content: "website" },
+      { property: "og:locale", content: "es_AR" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      { rel: "canonical", href: "https://aptitudfit.com.ar/" },
       {
         rel: "stylesheet",
         href: appCss,
       },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+      },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "icon", href: "/favicon.ico", sizes: "48x48" },
     ],
